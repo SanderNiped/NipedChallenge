@@ -1,0 +1,47 @@
+CREATE TABLE "BloodWork" (
+	"BloodWorkID"	INTEGER NOT NULL,
+	"TotalCholesterol"	NUMERIC NOT NULL,
+	"HDLCholesterol"	NUMERIC,
+	"LDLCholesterol"	NUMERIC,
+	"BloodSugar"	NUMERIC,
+	"SystolicBloodPressure"	NUMERIC,
+	"DiastolicBloodPressure"	NUMERIC,
+	PRIMARY KEY("BloodWorkID" AUTOINCREMENT)
+);
+
+CREATE TABLE "Questionnaires" (
+	"QuestionnaireID"	INTEGER NOT NULL,
+	"ExerciseWeeklyMinutes"	NUMERIC,
+	"SleepQuality"	TEXT,
+	"StressLevels"	TEXT,
+	"DietQuality"	TEXT,
+	PRIMARY KEY("QuestionnaireID" AUTOINCREMENT)
+);
+
+CREATE TABLE "Clients" (
+	"ID"	TEXT NOT NULL,
+	"Name"	TEXT NOT NULL,
+	"DateOfBirth"	TEXT,
+	"Gender"	NUMERIC,
+	"BloodWork"	INTEGER,
+	"Questionnaire"	INTEGER,
+	PRIMARY KEY("ID"),
+	CONSTRAINT "BloodWorkIDFK" FOREIGN KEY("BloodWork") REFERENCES "BloodWork"("BloodWorkID"),
+	CONSTRAINT "QuestionnaireIDFK" FOREIGN KEY("Questionnaire") REFERENCES "Questionnaires"("QuestionnaireID")
+);
+
+CREATE TABLE "MedicalGuidelines" (
+	"ID"	INTEGER NOT NULL,
+	"PropertyName"	TEXT,
+	"OptimalDescription"	TEXT,
+	"NeedsAttention"	TEXT,
+	"SeriousIssue"	TEXT,
+	PRIMARY KEY("ID" AUTOINCREMENT)
+);
+
+CREATE VIEW ClientView AS
+SELECT C.ID, C.Name, C.DateOfBirth, C.Gender, B.TotalCholesterol, B.HDLCholesterol, B.LDLCholesterol,
+B.BloodSugar, B.SystolicBloodPressure, B.DiastolicBloodPressure, Q.ExerciseWeeklyMinutes, Q.SleepQuality,
+Q.StressLevels, Q.DietQuality FROM BloodWork AS B INNER JOIN Clients AS C ON B.BloodWorkID = C.BloodWork 
+INNER JOIN Questionnaires AS Q ON C.Questionnaire = Q.QuestionnaireID ORDER BY C.Name
+
