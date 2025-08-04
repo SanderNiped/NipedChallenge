@@ -1,0 +1,44 @@
+﻿<Window x:Class="NipedChallenge.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:NipedChallenge"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1*" />
+            <ColumnDefinition Width="2*" />
+            <ColumnDefinition Width="1*" />
+            <ColumnDefinition Width="2*" />
+            <ColumnDefinition Width="1*" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="1*" />
+            <RowDefinition Height="1*" />
+            <RowDefinition Height="2*" />
+            <RowDefinition Height="1*" />
+            <RowDefinition Height="2*" />
+            <RowDefinition Height="1*" />
+        </Grid.RowDefinitions>
+        <TextBlock Name="DatabasePathBlock" Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="3" Grid.RowSpan="1" VerticalAlignment="Top" HorizontalAlignment="Left" 
+                   TextWrapping="WrapWithOverflow" />
+        <Button Name="CreateNewButton" Grid.Row="2" Grid.Column="1" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" HorizontalContentAlignment="Center" 
+                VerticalContentAlignment="Center" Click="CreateNewButton_Click" >
+            <TextBlock Text="Create New Database" TextWrapping="Wrap" />
+        </Button>
+        <Button Name="OpenExistingButton" Grid.Row="2" Grid.Column="3" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" HorizontalContentAlignment="Center" 
+                VerticalContentAlignment="Center" Click="OpenExistingButton_Click">
+            <TextBlock Text="Open Existing Database" TextWrapping="Wrap" />
+        </Button>
+        <Button Name="LoadFromFileButton" Grid.Row="4" Grid.Column="1" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" HorizontalContentAlignment="Center" 
+                VerticalContentAlignment="Center" Click="LoadFromFileButton_Click" >
+            <TextBlock Text="Load Clients and Medical Guidelines from File" TextWrapping="Wrap" />
+        </Button>
+        <Button Name="GetReportButton" Grid.Row="4" Grid.Column="3" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" HorizontalContentAlignment="Center" 
+                VerticalContentAlignment="Center" Click="GetReportButton_Click">
+            <TextBlock Text="Get a Report" TextWrapping="Wrap" />
+        </Button>
+    </Grid>
+</Window>
