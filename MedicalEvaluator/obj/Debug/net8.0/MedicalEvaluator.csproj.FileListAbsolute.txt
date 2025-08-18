@@ -1,0 +1,15 @@
+C:\Projects\Niped\NipedChallenge\MedicalEvaluator\bin\Debug\net8.0\MedicalEvaluator.exe
+C:\Projects\Niped\NipedChallenge\MedicalEvaluator\bin\Debug\net8.0\MedicalEvaluator.deps.json
+C:\Projects\Niped\NipedChallenge\MedicalEvaluator\bin\Debug\net8.0\MedicalEvaluator.runtimeconfig.json
+C:\Projects\Niped\NipedChallenge\MedicalEvaluator\bin\Debug\net8.0\MedicalEvaluator.dll
+C:\Projects\Niped\NipedChallenge\MedicalEvaluator\bin\Debug\net8.0\MedicalEvaluator.pdb
+C:\Projects\Niped\NipedChallenge\MedicalEvaluator\obj\Debug\net8.0\MedicalEvaluator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Niped\NipedChallenge\MedicalEvaluator\obj\Debug\net8.0\MedicalEvaluator.AssemblyInfoInputs.cache
+C:\Projects\Niped\NipedChallenge\MedicalEvaluator\obj\Debug\net8.0\MedicalEvaluator.AssemblyInfo.cs
+C:\Projects\Niped\NipedChallenge\MedicalEvaluator\obj\Debug\net8.0\MedicalEvaluator.csproj.CoreCompileInputs.cache
+C:\Projects\Niped\NipedChallenge\MedicalEvaluator\obj\Debug\net8.0\MedicalEvaluator.sourcelink.json
+C:\Projects\Niped\NipedChallenge\MedicalEvaluator\obj\Debug\net8.0\MedicalEvaluator.dll
+C:\Projects\Niped\NipedChallenge\MedicalEvaluator\obj\Debug\net8.0\refint\MedicalEvaluator.dll
+C:\Projects\Niped\NipedChallenge\MedicalEvaluator\obj\Debug\net8.0\MedicalEvaluator.pdb
+C:\Projects\Niped\NipedChallenge\MedicalEvaluator\obj\Debug\net8.0\MedicalEvaluator.genruntimeconfig.cache
+C:\Projects\Niped\NipedChallenge\MedicalEvaluator\obj\Debug\net8.0\ref\MedicalEvaluator.dll
