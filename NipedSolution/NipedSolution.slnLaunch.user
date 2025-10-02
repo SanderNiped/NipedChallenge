@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "NipedWebApi\\NipedWebApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "NipedWebApp\\NipedWebApp.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
